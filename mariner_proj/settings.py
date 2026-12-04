@@ -442,7 +442,12 @@ PRIVACY_POLICY_URL = os.environ.get(
     "MARINER-PRIVACY-POLICY-URL", "https://historicengland.org.uk/terms/privacy/"
 )
 TERMS_AND_CONDITIONS_URL = os.environ.get(
-    "MARINER_TERMS_AND_CONDITIONS_URL", "https://historicengland.org.uk/terms"
+    "MARINER-TERMS-AND-CONDITIONS-URL", "https://historicengland.org.uk/terms"
+)
+ACCESSIBILITY_STATEMENT_URL = os.environ.get(
+    "MARINER-ACCESSIBILITY-STATEMENT-URL",
+    "https://heazure.sharepoint.com/sites/INT-hub/SitePages/"
+    "Marine-Historic-Environment-Record-Accessibility-Statement.aspx",
 )
 
 RENDERERS = [
