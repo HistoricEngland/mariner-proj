@@ -441,6 +441,9 @@ ACCESSIBILITY_MODE = False
 PRIVACY_POLICY_URL = os.environ.get(
     "MARINER-PRIVACY-POLICY-URL", "https://historicengland.org.uk/terms/privacy/"
 )
+TERMS_AND_CONDITIONS_URL = os.environ.get(
+    "MARINER_TERMS_AND_CONDITIONS_URL", "https://historicengland.org.uk/terms"
+)
 
 RENDERERS = [
     {
