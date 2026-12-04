@@ -438,6 +438,9 @@ CANTALOUPE_DIR = os.path.join(ROOT_DIR, UPLOADED_FILES_DIR)
 CANTALOUPE_HTTP_ENDPOINT = "http://localhost:8182/"
 
 ACCESSIBILITY_MODE = False
+PRIVACY_POLICY_URL = os.environ.get(
+    "MARINER-PRIVACY-POLICY-URL", "https://historicengland.org.uk/terms/privacy/"
+)
 
 RENDERERS = [
     {
