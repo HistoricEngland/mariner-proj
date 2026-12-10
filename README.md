@@ -23,7 +23,7 @@ This repository includes an `arches-containers` project configuration, so you ca
    ```bash
    act import -p mariner_proj
    ```
-   > ⚠️ There known issue with `arches-containers==1.2.0` where the `-p` parameter for import does not correctly install the project. Please use `act import` and then select the project from the interactive list instead. Choose the option NOT to generate a new hash when asked. 
+   > ⚠️ There known issue with `arches-containers==1.1.2` where the `-p` parameter for import does not correctly install the project. Please use `act import` and then select the project from the interactive list instead. Choose the option NOT to generate a new hash when asked. 
 
 4. Activate the project:
 
