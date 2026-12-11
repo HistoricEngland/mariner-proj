@@ -439,6 +439,18 @@ CANTALOUPE_HTTP_ENDPOINT = "http://localhost:8182/"
 
 ACCESSIBILITY_MODE = False
 
+PRIVACY_POLICY_URL = os.environ.get(
+    "MARINER-URL-PRIVACY-POLICY", "https://historicengland.org.uk/terms/privacy/"
+)
+TERMS_AND_CONDITIONS_URL = os.environ.get(
+    "MARINER-URL-TERMS-AND-CONDITIONS", "https://historicengland.org.uk/terms"
+)
+ACCESSIBILITY_STATEMENT_URL = os.environ.get(
+    "MARINER-URL-ACCESSIBILITY-STATEMENT",
+    "https://heazure.sharepoint.com/sites/INT-hub/SitePages/"
+    "Marine-Historic-Environment-Record-Accessibility-Statement.aspx",
+)
+
 RENDERERS = [
     {
         "name": "imagereader",

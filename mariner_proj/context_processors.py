@@ -36,6 +36,9 @@ def project_settings(request=None):
                 settings, "APPLICATIONINSIGHTS_CONNECTION_STRING", ""
             ),
             "APPINSIGHT_SERVICE_NAME": getattr(settings, "APPINSIGHT_SERVICE_NAME", ""),
+            "PRIVACY_POLICY_URL": settings.PRIVACY_POLICY_URL,
+            "TERMS_AND_CONDITIONS_URL": settings.TERMS_AND_CONDITIONS_URL,
+            "ACCESSIBILITY_STATEMENT_URL": settings.ACCESSIBILITY_STATEMENT_URL,
             # Add any other project-specific settings here as needed
         },
         **cookie_consent(request),

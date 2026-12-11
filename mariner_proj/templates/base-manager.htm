@@ -275,12 +275,42 @@
                         </ul>
                         {% endif %}
 
+                        <!-- Privacy Policy -->
+                        <li>
+                            <a aria-labelledby="privacy-link-label" href="{{ proj_settings.PRIVACY_POLICY_URL }}" target="_blank">
+                                <i class="fa fa-shield"></i>
+                                <span class="menu-title">
+                                    <strong id="privacy-link-label">{% trans "Privacy policy" %}</strong>
+                                </span>
+                            </a>
+                        </li>
+
+                        <!--Terms & conditions-->
+                        <li>
+                            <a aria-labelledby="terms-link-label" href="{{ proj_settings.TERMS_AND_CONDITIONS_URL }}" target="_blank">
+                                <i class="fa fa-file-text-o"></i>
+                                <span class="menu-title">
+                                    <strong id="terms-link-label">{% trans "Terms & Conditions" %}</strong>
+                                </span>
+                            </a>
+                        </li>
+                        
                         <!-- Accessibility -->
                         <li>
-                            <a aria-labelledby="accessibility-link-label" href="https://heazure.sharepoint.com/sites/INT-hub/SitePages/Marine-Historic-Environment-Record-Accessibility-Statement.aspx" target="_blank">
+                            <a aria-labelledby="accessibility-link-label" href="{{ proj_settings.ACCESSIBILITY_STATEMENT_URL }}" target="_blank">
                                 <i class="fa fa-universal-access"></i>
                                 <span class="menu-title">
                                     <strong id="accessibility-link-label">{% trans "Accessibility" %}</strong>
+                                </span>
+                            </a>
+                        </li>
+
+                        <!-- Cookie -->
+                        <li>
+                            <a aria-labelledby="cookie-link-label" href="#" target="_blank" data-bind="click: function() { CookieControl.open() }">
+                                <i class="fa fa-check-circle"></i>
+                                <span class="menu-title">
+                                    <strong id="cookie-link-label">{% trans "Cookie Control" %}</strong>
                                 </span>
                             </a>
                         </li>
