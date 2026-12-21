@@ -1,0 +1,35 @@
+{% load i18n %}
+{% load webpack_static from webpack_loader %}
+<div class="common-ui-featurette7">
+    <h2 id="bm-contact">Contact Us</h2>
+    <div class="jumbotron common-ui-jumbotron">
+        <h3>The {{ common_ui_project_title }}</h3>
+        <div class="row common-ui-address-phone">
+            <div class="col-sm-12 common-ui-contact-row">
+                <div class="common-ui-contact-icon hidden-xs">
+                    <img src="{% webpack_static 'img/landing/icon-email.svg' %}" width="25" height="25"
+                        alt="Email icon">
+                </div>
+                <div class="common-ui-contact-details">
+                    <p><strong>Email</strong><br>
+                        <a href="mailto:{{ common_ui_project_email }}">{{ common_ui_project_email }}</a>
+                    </p>
+                </div>
+            </div>
+            <div class="col-sm-12 common-ui-contact-row">
+                <div class="common-ui-contact-icon hidden-xs">
+                    <img src="{% webpack_static 'img/landing/icon-phone.svg' %}" width="25" height="25"
+                        alt="Phone icon">
+                </div>
+                <div class="common-ui-contact-details">
+                    <p><strong>Phone number</strong><br>
+                        {{ common_ui_project_phone }}
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div>
+        <p>All photographs used on this page are &copy; Historic England Archive</p>
+    </div>
+</div>

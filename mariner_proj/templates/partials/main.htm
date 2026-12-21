@@ -1,0 +1,107 @@
+{% load i18n %}
+{% load webpack_static from webpack_loader %}
+<div class="common-ui-featurette2">
+    <div class="common-ui-searchbtn-container">
+        <p>
+            <a class="common-ui-button" href="/search" role="button">Search the {{ common_ui_project_title }}</a>
+        </p>
+    </div>
+    <div class="common-ui-featurette2-sub-container">
+        <p><strong>Status Notification:</strong> The new online database built to host the Marine Historic Environment
+            Record (HER) using the Arches cultural heritage inventory software platform is currently in an initial
+            extended accessibility and usability testing phase. This means that this website is currently only
+            accessible to select internal users while this testing takes place. If you are a user and have feedback
+            on the usability or accessibility of the system, please contact <a href="mailto:marine-her@historicengland.org.uk">marine-her@historicengland.org.uk</a>.</p>
+        <h2>On this page</h2>
+        <ul>
+            <li><a href="#bm-what-service">What is the Marine Historic Environment Record?</a></li>
+            <li><a href="#bm-records-held">What type of records do we hold?</a></li>
+            <li><a href="#bm-records-provide">What type of records do we provide?</a></li>
+            <li><a href="#bm-how-to-use">How to use the Marine HER</a></li>
+            <li><a href="#bm-contact">Contact Us</a></li>
+        </ul>
+    </div>
+</div>
+<div class="common-ui-featurette3">
+    <h2 id="bm-what-service" tabindex="0" role="heading" aria-level="2">What is the Marine Historic Environment Record?</h2>
+    <p>The Marine Historic Environment Record is the first port of call for anyone seeking information about heritage
+        that is located in England's seas and tidal waters, from the mean high water mark out to the edge of the
+        offshore marine planning area.</p>
+    <div class="thumbnail common-ui-thumbnail common-ui-featurette-image-block common-ui-featurette3-first-block">
+        <img src="{% webpack_static 'img/landing/marine-her-map.jpg' %}" aria-labelledby="what-is-map">
+        <div class="caption common-ui-caption" id="what-is-map">
+            Coverage of the Marine Historic Environment Record, showing territorial waters up to 12 nautical
+            miles offshore (red line) and the English offshore marine planning area up to 200 nautical
+            miles offshore (blue polygon)
+        </div>
+    </div>
+    <p>The Marine Historic Environment Record documents England's coastal, intertidal and underwater heritage,
+        from the prehistoric submerged landscapes of Doggerland in the North Sea, to WWII sea defences, to newly
+        discovered wrecks. It is constantly updated with the latest available research, by Historic England marine
+        and coastal specialists.</p>
+</div>
+<div class="common-ui-featurette3">
+    <h2 id="bm-records-held" tabindex="0" role="heading" aria-level="2">What type of records do we hold?</h2>
+    <p>We hold records detailing archaeological investigations of coastal structures, and intertidal and underwater
+        sites including over 6,000 shipwrecks and aircraft wrecks, obstructions, submerged prehistoric landscapes,
+        marine buildings and structures (such as seaforts, fish traps, docks, harbours, jetties, sea defences),
+        and find spots. These records are based on archaeological reports, radio carbon dates, reports from Marine
+        aggregate extractions, UKHO data, historic seascape characterisation, local and project data sets
+        (including CITiZAN), recreational diver information, and Receiver of Wreck droit finds. We also hold
+        records that document 31,000 recorded vessel losses, where no physical site has been found, based on
+        historical documentary evidence such as historic news articles and Lloyds listings.</p>
+</div>
+<div class="common-ui-featurette3">
+    <h2 id="bm-records-provide" tabindex="0" role="heading" aria-level="2">What type of records do we provide?</h2>
+    <p>Dependant on the type of the query, we can provide exports of our records, including the following in
+        HTML format:</p>
+    <ul>
+        <li>Wreck Sites</li>
+        <li>Maritime Vessels</li>
+        <li>Aircraft Crash Sites</li>
+        <li>Historic Aircraft</li>
+        <li>Monuments</li>
+        <li>Artefacts</li>
+        <li>Activities</li>
+    </ul>
+    <p>All of our records can also be exported in CSV format, and where possible, geospatially in Shapefile
+        format. Additional data and contextual information derived from GIS layers held by the Marine HER
+        can be provided where relevant.</p>
+    <p>Where source materials cited in these records have been digitally archived by an external trusted
+        repository, links through to these resources have been provided. Source materials held by the Marine
+        HER will be viewable upon request. Please note that requests to view material
+        held by the Historic England Archive should be directed to
+        <a href="https://historicengland.org.uk/images-books/archive/" target="_blank">Archive Services</a>.</p>
+    <p>Historic England is committed to the open sharing of data relating to nationally designated sites on
+        the National Heritage List for England (NHLE), as well as other key datasets, through their Open
+        Data Hub under the Open Government Licence v3 (OGL). Therefore, records in the Marine HER that are
+        designated as Protected Wreck sites and Scheduled Monuments are also present within the freely
+        available NHLE datasets. However, the contents of these two datasets are not identical, with the
+        Marine HER more frequently updated with the latest research and fieldwork results. As such, we would
+        recommend using both datasets.</p>
+    <div class="row common-ui-featurette3-row">
+        <div class="thumbnail common-ui-thumbnail common-ui-featurette-image-block common-ui-featurette3-first-block">
+            <img src="{% webpack_static 'img/landing/about-left.png' %}" aria-labelledby="img-left">
+            <div class="caption common-ui-caption">
+                <a id="img-left" href="https://historicengland.org.uk/whats-new/research/the-london-wreck/" target="_blank">Close up of the gnomon of the pocket sun dial from the wreck of The London</a>
+            </div>
+        </div>
+        <div class="thumbnail common-ui-thumbnail common-ui-featurette-image-block">
+            <img src="{% webpack_static 'img/landing/about-right.png' %}" aria-labelledby="img-right">
+            <div class="caption common-ui-caption">
+                <a id="img-right" href="https://historicengland.org.uk/whats-new/news/innovative-marking-technology-protect-shipwrecks-heritage-crime" target="_blank">A bronze gun found at the wreck site of the Klein Hollandia, and a cuttlefish nearby</a>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="common-ui-featurette3">
+    <h2 id="bm-how-to-use" tabindex="0" role="heading" aria-level="2">How to use the Marine HER</h2>
+    <p>The Marine HER is a public record, and we welcome enquires from anyone interested in England's marine
+        historic environment. This website allows users to view and search Marine HER records for free.
+        To request an export of any part of our dataset, please contact us by email or phone using the
+        details below.</p>
+    <p>Please be aware that while this website may be used by commercial and academic users to carry
+        out preliminary investigations or decide the parameters for a full search, these users should
+        contact the Marine HER to request a full search, as this will include any necessary record creation
+        or enhancement work and ensure they receive the most up-to-date and accurate dataset possible.</p>
+</div>

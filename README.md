@@ -1,4 +1,4 @@
-# Mariner Project
+# Marine HER Project
 
 This is the top level Arches project for the Marine HER system.
 
@@ -40,3 +40,9 @@ This repository includes an `arches-containers` project configuration, so you ca
 6. Once setup and webpack builds are complete, open a browser and navigate to `http://localhost:8002` or use `act view` in a terminal to open the project in your default browser.
 
 For more details, see the [arches-containers documentation](../arches-containers/readme.md).
+
+## Shared UI
+
+The `arches-he-common-ui` extension supplies the landing page and `partials/appinsights.htm`. Keep both `common_ui_settings` and Marine HER's `project_settings` context processors enabled: the shared templates use the `COMMON_UI_*` settings, while Marine HER's login, manager, and analytics templates still use `proj_settings`.
+
+The shared hero expects `COMMON_UI_HERO_IMAGE_URL` to resolve to a browser URL, not a path relative to the project. Marine HER resolves its image from `media/img/landing/featurette1.png` through Django staticfiles when rendering the page.

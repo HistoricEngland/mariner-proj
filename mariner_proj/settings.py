@@ -6,6 +6,8 @@ import os
 import inspect
 import semantic_version
 from datetime import datetime, timedelta
+from django.templatetags.static import static
+from django.utils.functional import lazy
 from django.utils.translation import gettext_lazy as _
 
 try:
@@ -144,6 +146,7 @@ INSTALLED_APPS = (
     "django.contrib.staticfiles",
     "django.contrib.gis",
     "django_hosts",
+    "arches_he_common_ui",
     "arches",
     "arches.app.models",
     "arches.management",
@@ -167,6 +170,7 @@ INSTALLED_APPS += ("arches.app",)
 
 ARCHES_APPLICATIONS = (
     "mariner_app",
+    "arches_he_common_ui",
     "arches_he_sysref_funcs",
     "arches_he_data_transformation",
     "arches_he_location_extensions",
@@ -214,6 +218,7 @@ TEMPLATES = build_templates_config(
         "arches.app.utils.context_processors.livereload",
         "arches.app.utils.context_processors.map_info",
         "arches.app.utils.context_processors.app_settings",
+        "arches_he_common_ui.context_processors.common_ui_settings",
         "mariner_proj.context_processors.project_settings",
     ],
 )
@@ -550,6 +555,16 @@ SILENCED_SYSTEM_CHECKS.extend(
     ]
 )
 
+# Common UI settings for the project
+COMMON_UI_PROJECT_TITLE = "Marine Historic Environment Record"
+COMMON_UI_PROJECT_TITLE_SHORT = "Mariner HER"
+COMMON_UI_HERO_TEXT = "The online heritage information and management system for the marine historic environment."
+COMMON_UI_HERO_IMAGE_URL = lazy(static, str)("img/landing/featurette1.png")
+COMMON_UI_PROJECT_EMAIL = "marine-her@historicengland.org.uk"
+COMMON_UI_PROJECT_PHONE = "01793 445100"
+COMMON_UI_ACCESSIBILITY_URL = "https://heazure.sharepoint.com/sites/INT-hub/SitePages/Marine-Historic-Environment-Record-Accessibility-Statement.aspx"
+COMMON_UI_PRIVACY_POLICY_URL = "https://historicengland.org.uk/terms/privacy/"
+COMMON_UI_TERMS_AND_CONDITIONS_URL = "https://historicengland.org.uk/terms"
 
 try:
     from .package_settings import *
