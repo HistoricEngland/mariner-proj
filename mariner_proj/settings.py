@@ -562,9 +562,9 @@ COMMON_UI_HERO_TEXT = "The online heritage information and management system for
 COMMON_UI_HERO_IMAGE_URL = lazy(static, str)("img/landing/featurette1.png")
 COMMON_UI_PROJECT_EMAIL = "marine-her@historicengland.org.uk"
 COMMON_UI_PROJECT_PHONE = "01793 445100"
-COMMON_UI_ACCESSIBILITY_URL = "https://heazure.sharepoint.com/sites/INT-hub/SitePages/Marine-Historic-Environment-Record-Accessibility-Statement.aspx"
-COMMON_UI_PRIVACY_POLICY_URL = "https://historicengland.org.uk/terms/privacy/"
-COMMON_UI_TERMS_AND_CONDITIONS_URL = "https://historicengland.org.uk/terms"
+COMMON_UI_ACCESSIBILITY_URL = ACCESSIBILITY_STATEMENT_URL
+COMMON_UI_PRIVACY_POLICY_URL = PRIVACY_POLICY_URL
+COMMON_UI_TERMS_AND_CONDITIONS_URL = TERMS_AND_CONDITIONS_URL
 
 try:
     from .package_settings import *

@@ -46,3 +46,13 @@ For more details, see the [arches-containers documentation](../arches-containers
 The `arches-he-common-ui` extension supplies the landing page and `partials/appinsights.htm`. Keep both `common_ui_settings` and Marine HER's `project_settings` context processors enabled: the shared templates and password reset footer links use the `COMMON_UI_*` settings, while Marine HER's login, manager, and analytics templates still use `proj_settings`.
 
 The shared hero expects `COMMON_UI_HERO_IMAGE_URL` to resolve to a browser URL, not a path relative to the project. Marine HER resolves its image from `media/img/landing/featurette1.png` through Django staticfiles when rendering the page.
+
+The shared UI, login, and manager pages use the same footer URLs. Set these environment variables for the Django process to override the defaults:
+
+| Footer link | Environment variable |
+| --- | --- |
+| Accessibility | `MARINER-URL-ACCESSIBILITY-STATEMENT` |
+| Privacy policy | `MARINER-URL-PRIVACY-POLICY` |
+| Terms and conditions | `MARINER-URL-TERMS-AND-CONDITIONS` |
+
+If a variable is unset, its link keeps the existing default URL.
